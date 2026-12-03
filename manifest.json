@@ -1,7 +1,7 @@
 {
-  "version": "2.0.2",
+  "version": "2.0.3",
   "url": "https://raw.githubusercontent.com/imnotdvl/graafschap-updates/main/app.asar",
-  "sha256": "debce9ae88541fb490afb9dbb2fcc50375fa7d3770b0965b0da5be9873c8b032",
-  "sig": "IZaTyu6nPaRWKiRiKKCR6SBwQZ/4BYChXE49z8Pytwaj/s+WO7MmgI1v0WCBoSOj/aGraWpJmba9K/+soY32Aw==",
-  "notes": "Atualizações assinadas + papel de parede em tela cheia"
+  "sha256": "84497ce75bba726efa1de3d0f9cc4efd40a084a2164a5cac477cb2f344fa0578",
+  "sig": "EF9Tdt7Gtv943Fj05YMHZgR/Y7HEzrtnHYgc1FNojPfi+PMcjgnMbVw0DNZqMdOlwuD7kginHIs7iBri2zCVBg==",
+  "notes": "Cor da bola personalizada"
 }
