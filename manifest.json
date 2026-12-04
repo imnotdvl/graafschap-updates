@@ -1,7 +1,7 @@
 {
-  "version": "2.0.6",
+  "version": "2.0.7",
   "url": "https://raw.githubusercontent.com/imnotdvl/graafschap-updates/main/app.asar",
-  "sha256": "ba53ed55e1d8644b0753ba10e4336f1ad317989a1b5383822d5de7682d8d6d58",
-  "sig": "1BuKJYMcB3NP/WpYtUOWxDbuYH/wUazL5oL+g5vY5hExUQhQCd/LEbMkf7uydrzozDLDWs71Ny7pgUX99LnVBA==",
-  "notes": "Música nova no menu inicial"
+  "sha256": "63a0b2d558ebc378e8ae60b1d48ddb3f24e8cc666ff19f1d2003a27f63ad649b",
+  "sig": "uu7Rtir4InchOQ3ZUjQVgYQJQScfl/U8f2fsctprEFldHZYuqbcXjUqxFtyCPuN2tXbEsBkbShIIldkbSSJ3Bg==",
+  "notes": "Corrige atualização travada + música nova no menu"
 }
