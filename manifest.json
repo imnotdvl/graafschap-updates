@@ -1,7 +1,7 @@
 {
-  "version": "2.0.3",
+  "version": "2.0.4",
   "url": "https://raw.githubusercontent.com/imnotdvl/graafschap-updates/main/app.asar",
-  "sha256": "84497ce75bba726efa1de3d0f9cc4efd40a084a2164a5cac477cb2f344fa0578",
-  "sig": "EF9Tdt7Gtv943Fj05YMHZgR/Y7HEzrtnHYgc1FNojPfi+PMcjgnMbVw0DNZqMdOlwuD7kginHIs7iBri2zCVBg==",
-  "notes": "Cor da bola personalizada"
+  "sha256": "c8e30cebfdcd1e80ebee9905802992884917e1ef5314ac3a8c976e0451f73f95",
+  "sig": "IoePjHUiGiZEh0lrgbLIoBHMmTNHDjF/wp7o7gF/USkJ4vwZf8AvoH8QaAyqNbaPOe1no9F6PY+1wEjddxhlDw==",
+  "notes": "Corrige tela preta e FPS baixo em PCs fracos (modo leve)"
 }
