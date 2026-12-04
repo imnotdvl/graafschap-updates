@@ -1,7 +1,7 @@
 {
-  "version": "2.0.4",
+  "version": "2.0.5",
   "url": "https://raw.githubusercontent.com/imnotdvl/graafschap-updates/main/app.asar",
-  "sha256": "c8e30cebfdcd1e80ebee9905802992884917e1ef5314ac3a8c976e0451f73f95",
-  "sig": "IoePjHUiGiZEh0lrgbLIoBHMmTNHDjF/wp7o7gF/USkJ4vwZf8AvoH8QaAyqNbaPOe1no9F6PY+1wEjddxhlDw==",
-  "notes": "Corrige tela preta e FPS baixo em PCs fracos (modo leve)"
+  "sha256": "c1e31e137c35153746015586e52dfff28f16ec7fb5eac2f412bf6b49f38fd7db",
+  "sig": "t1hxnXWPtN1FG4hDs3+0COj1NnmFOInV0xjlWBaqC/VVUlwsF9LvNsvUD/jEceNg1wrHPTvsSYy+aAwGEOD4DA==",
+  "notes": "Mira só perto da bola; mais leve em sala cheia"
 }
