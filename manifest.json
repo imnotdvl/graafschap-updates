@@ -1,7 +1,7 @@
 {
-  "version": "2.0.5",
+  "version": "2.0.6",
   "url": "https://raw.githubusercontent.com/imnotdvl/graafschap-updates/main/app.asar",
-  "sha256": "c1e31e137c35153746015586e52dfff28f16ec7fb5eac2f412bf6b49f38fd7db",
-  "sig": "t1hxnXWPtN1FG4hDs3+0COj1NnmFOInV0xjlWBaqC/VVUlwsF9LvNsvUD/jEceNg1wrHPTvsSYy+aAwGEOD4DA==",
-  "notes": "Mira só perto da bola; mais leve em sala cheia"
+  "sha256": "ba53ed55e1d8644b0753ba10e4336f1ad317989a1b5383822d5de7682d8d6d58",
+  "sig": "1BuKJYMcB3NP/WpYtUOWxDbuYH/wUazL5oL+g5vY5hExUQhQCd/LEbMkf7uydrzozDLDWs71Ny7pgUX99LnVBA==",
+  "notes": "Música nova no menu inicial"
 }
