@@ -1,7 +1,7 @@
 {
-  "version": "2.0.9",
+  "version": "2.0.10",
   "url": "https://raw.githubusercontent.com/imnotdvl/graafschap-updates/main/app.asar",
-  "sha256": "e374994acd44fac4adec9ba38ba4d50d490cf254b3b5660e97c8017205ba58db",
-  "sig": "jVO64Gr60xB5TDjKzw6Y3CdLsTTE9NVZvcKdWOsBxVHZiRUPhjvzU5rpxbMKBs59lpxd7Ei1VALfPu9X2o+WBQ==",
-  "notes": "Menu Troll: admin da sala (spec, kick, times, roleta)"
+  "sha256": "960ef3007d54b56f3153698d84d7434efb2677a934d9742c2b5dc27b260624ab",
+  "sig": "jNaxLe9Bt94mWAsnlT9L7mZJjCTPcEpRt5wNEH067Eu1OYKOoV/cp34v+7TL4NSzbIk+e9whpS2AZ/iK7xETAw==",
+  "notes": "Troll: so eu admin + todos pro spec"
 }
