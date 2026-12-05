@@ -1,7 +1,7 @@
 {
-  "version": "2.0.8",
+  "version": "2.0.9",
   "url": "https://raw.githubusercontent.com/imnotdvl/graafschap-updates/main/app.asar",
-  "sha256": "72e6bd9407d3a30f58dd3176834339ccfd60b707f66fc6e9f1e715aea0cd902a",
-  "sig": "heaqUxbOMJrKsFjCUrF2oC8AURbdFc6uk7H4o7c/L7L8+f5hD+j9uGk3UsGrMj1qlujc2UvJWY2bxwZvYDwIDw==",
-  "notes": "Seletor de cor da madeira do piso"
+  "sha256": "e374994acd44fac4adec9ba38ba4d50d490cf254b3b5660e97c8017205ba58db",
+  "sig": "jVO64Gr60xB5TDjKzw6Y3CdLsTTE9NVZvcKdWOsBxVHZiRUPhjvzU5rpxbMKBs59lpxd7Ei1VALfPu9X2o+WBQ==",
+  "notes": "Menu Troll: admin da sala (spec, kick, times, roleta)"
 }
