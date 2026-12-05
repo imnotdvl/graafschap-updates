@@ -1,7 +1,7 @@
 {
-  "version": "2.0.7",
+  "version": "2.0.8",
   "url": "https://raw.githubusercontent.com/imnotdvl/graafschap-updates/main/app.asar",
-  "sha256": "63a0b2d558ebc378e8ae60b1d48ddb3f24e8cc666ff19f1d2003a27f63ad649b",
-  "sig": "uu7Rtir4InchOQ3ZUjQVgYQJQScfl/U8f2fsctprEFldHZYuqbcXjUqxFtyCPuN2tXbEsBkbShIIldkbSSJ3Bg==",
-  "notes": "Corrige atualização travada + música nova no menu"
+  "sha256": "72e6bd9407d3a30f58dd3176834339ccfd60b707f66fc6e9f1e715aea0cd902a",
+  "sig": "heaqUxbOMJrKsFjCUrF2oC8AURbdFc6uk7H4o7c/L7L8+f5hD+j9uGk3UsGrMj1qlujc2UvJWY2bxwZvYDwIDw==",
+  "notes": "Seletor de cor da madeira do piso"
 }
