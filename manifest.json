@@ -1,7 +1,7 @@
 {
-  "version": "2.0.18",
+  "version": "2.0.19",
   "url": "https://raw.githubusercontent.com/imnotdvl/graafschap-updates/main/app.asar",
-  "sha256": "d73e93568e8972e481ae6cbfeaedaca83cb6cb378834b0c73cbd4eae83da63c6",
-  "sig": "wS3qCVUOLP5iWzkRdfRcCvunXzUR0J9zJtsQjmUBim3QmhFgTYc3mz6SRcB4OVmMcPeprxR0lcp4ewd1u69FCQ==",
-  "notes": "Ver uniforme dos amigos + musica de inicio"
+  "sha256": "1442dc48563a222fc374ff0a63bd3905e4816314235b67351e5ddf70de1b266a",
+  "sig": "dMq5ZwMlNCpufrP+bcMY8tYFl3GKR0hMxYEYQizlywr6RfH0c8PFZfx88JKavIY6C5qkUvmaGnxBLmbst286AQ==",
+  "notes": "Medidor do uniforme"
 }
