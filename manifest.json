@@ -1,7 +1,7 @@
 {
-  "version": "2.0.21",
+  "version": "2.0.22",
   "url": "https://raw.githubusercontent.com/imnotdvl/graafschap-updates/main/app.asar",
-  "sha256": "83867582267b6ec9a36a0e046afc64d0873ee89fd55b9582d0d73d529cf59650",
-  "sig": "rmQpoh5gQQGB5yKYgJTjT2vf5dTddJ3NG7K8RZwxNrx4z8Ad4D6w9bKDyjMLnI8I8V4BICEUOreRqoFZOAKYCw==",
-  "notes": "Uniforme desenha em cima do disco (ordem corrigida)"
+  "sha256": "1aa673b2f74f800d39a1a8a33b028ac509a2040cb27f7539dc355a6b48ca5243",
+  "sig": "KN2kKX5LSqAO6tdsnkXnyD4QzVv7G7Mc/Rp/WF782GCknNLdnQwPD+Hyr5WGgmMHp1x2QYnL0QWU+egQAK3nBQ==",
+  "notes": "Uniforme desenhado no avatar do jogador (posicao/tamanho certos)"
 }
