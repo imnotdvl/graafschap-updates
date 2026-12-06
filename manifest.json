@@ -1,7 +1,7 @@
 {
-  "version": "2.0.10",
+  "version": "2.0.15",
   "url": "https://raw.githubusercontent.com/imnotdvl/graafschap-updates/main/app.asar",
-  "sha256": "960ef3007d54b56f3153698d84d7434efb2677a934d9742c2b5dc27b260624ab",
-  "sig": "jNaxLe9Bt94mWAsnlT9L7mZJjCTPcEpRt5wNEH067Eu1OYKOoV/cp34v+7TL4NSzbIk+e9whpS2AZ/iK7xETAw==",
-  "notes": "Troll: so eu admin + todos pro spec"
+  "sha256": "3775638a5ad374884a188a26ca70b48009b367e919e349c4cc0c705d4981f9c3",
+  "sig": "Jfv0/75adLBKwzfJn59Hvrl4/Pfn0Y2l4/q8FcVVHs0L7FYGNHR2W8FxoTUBb0xNnV5m+6Xzbd72fuXtW/GsCA==",
+  "notes": "1.0 Estável — menu Troll + mira nova (verde/amarelo/vermelho)"
 }
