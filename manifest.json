@@ -1,7 +1,7 @@
 {
-  "version": "2.0.19",
+  "version": "2.0.20",
   "url": "https://raw.githubusercontent.com/imnotdvl/graafschap-updates/main/app.asar",
-  "sha256": "1442dc48563a222fc374ff0a63bd3905e4816314235b67351e5ddf70de1b266a",
-  "sig": "dMq5ZwMlNCpufrP+bcMY8tYFl3GKR0hMxYEYQizlywr6RfH0c8PFZfx88JKavIY6C5qkUvmaGnxBLmbst286AQ==",
-  "notes": "Medidor do uniforme"
+  "sha256": "ffa45a29a15f82b317b2f725c036d745426f9cd0af9125bbc1d6cd56827e19f1",
+  "sig": "Fc1FbaF8bBP1PSrz9uL+aOhkT7h2CUC18X51HCXCgZTlknD/elHFa/pFoEp1/mY2AwEcwklAaH0eSOnPFjQEDQ==",
+  "notes": "Uniforme: imagem menor + medidor detalhado"
 }
