@@ -1,7 +1,7 @@
 {
-  "version": "2.0.15",
+  "version": "2.0.18",
   "url": "https://raw.githubusercontent.com/imnotdvl/graafschap-updates/main/app.asar",
-  "sha256": "3775638a5ad374884a188a26ca70b48009b367e919e349c4cc0c705d4981f9c3",
-  "sig": "Jfv0/75adLBKwzfJn59Hvrl4/Pfn0Y2l4/q8FcVVHs0L7FYGNHR2W8FxoTUBb0xNnV5m+6Xzbd72fuXtW/GsCA==",
-  "notes": "1.0 Estável — menu Troll + mira nova (verde/amarelo/vermelho)"
+  "sha256": "d73e93568e8972e481ae6cbfeaedaca83cb6cb378834b0c73cbd4eae83da63c6",
+  "sig": "wS3qCVUOLP5iWzkRdfRcCvunXzUR0J9zJtsQjmUBim3QmhFgTYc3mz6SRcB4OVmMcPeprxR0lcp4ewd1u69FCQ==",
+  "notes": "Ver uniforme dos amigos + musica de inicio"
 }
